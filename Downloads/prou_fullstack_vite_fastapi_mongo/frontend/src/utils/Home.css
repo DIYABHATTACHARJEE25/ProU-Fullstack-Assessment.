@@ -1,0 +1,80 @@
+/* Full Page Purple Gradient */
+.home-container {
+  height: 100vh;
+  width: 100%;
+  background: linear-gradient(135deg, #4c1d95, #7c3aed);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* Glassmorphism Card */
+.card {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 40px 50px;
+  width: 100%;
+  max-width: 450px;
+  border-radius: 20px;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  text-align: center;
+  color: white;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.card h1 {
+  margin-bottom: 10px;
+  font-size: 2.5rem;
+  font-weight: 700;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+.card p {
+  margin-bottom: 30px;
+  font-size: 1.1rem;
+  opacity: 0.9;
+  line-height: 1.5;
+}
+
+/* Input Fields (NEW - Required for Login) */
+.form-input {
+  width: 100%;
+  padding: 14px 16px;
+  margin-bottom: 15px;
+  background: rgba(255, 255, 255, 0.9);
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  color: #333;
+  outline: none;
+  transition: transform 0.2s;
+}
+
+.form-input:focus {
+  transform: scale(1.02);
+  background: white;
+  box-shadow: 0 0 0 3px rgba(167, 139, 250, 0.5);
+}
+
+/* Buttons */
+.btn {
+  width: 100%;
+  padding: 14px 20px;
+  background: white;
+  color: #6d28d9; /* Deep Purple Text */
+  border: none;
+  border-radius: 10px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  background: #f3f4f6;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+}
